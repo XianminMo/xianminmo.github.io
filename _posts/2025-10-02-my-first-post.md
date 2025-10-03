@@ -1,6 +1,6 @@
 ---
 title: "Hello World! 这是我的第一篇博客"
-date: 2025-10-04 12:00:00 +0800
+date: 2025-10-02 12:00:00 +0800
 categories: [Blog]
 tags: [Jekyll, GitHub Pages]
 ---
